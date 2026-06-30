@@ -1,0 +1,51 @@
+name,email,phone,current_company,title,location_city,location_region,location_country,linkedin,github,portfolio,headline,years_experience,education_institution,education_degree,skills
+CSV Only 1,csv1@mail.com,9876502001,ABC Corp,Software Engineer,Chennai,Tamil Nadu,India,https://linkedin.com/in/csv1,https://github.com/csv1,,Backend Developer,4,Anna University,B.Tech IT,"Python, SQL"
+CSV Only 2,csv2@mail.com,9876502002,ABC Corp,Software Engineer,Chennai,Tamil Nadu,India,https://linkedin.com/in/csv2,https://github.com/csv2,,Backend Developer,5,Anna University,B.Tech IT,"Python, SQL"
+CSV Only 3,csv3@mail.com,9876502003,ABC Corp,Software Engineer,Chennai,Tamil Nadu,India,https://linkedin.com/in/csv3,https://github.com/csv3,,Backend Developer,6,Anna University,B.Tech IT,"Python, SQL"
+CSV Only 4,csv4@mail.com,9876502004,ABC Corp,Software Engineer,Chennai,Tamil Nadu,India,https://linkedin.com/in/csv4,https://github.com/csv4,,Backend Developer,7,Anna University,B.Tech IT,"Python, SQL"
+CSV Only 5,csv5@mail.com,9876502005,ABC Corp,Software Engineer,Chennai,Tamil Nadu,India,https://linkedin.com/in/csv5,https://github.com/csv5,,Backend Developer,3,Anna University,B.Tech IT,"Python, SQL"
+CSV Only 6,csv6@mail.com,9876502006,ABC Corp,Software Engineer,Chennai,Tamil Nadu,India,https://linkedin.com/in/csv6,https://github.com/csv6,,Backend Developer,4,Anna University,B.Tech IT,"Python, SQL"
+CSV Only 7,csv7@mail.com,9876502007,ABC Corp,Software Engineer,Chennai,Tamil Nadu,India,https://linkedin.com/in/csv7,https://github.com/csv7,,Backend Developer,5,Anna University,B.Tech IT,"Python, SQL"
+CSV Only 8,csv8@mail.com,9876502008,ABC Corp,Software Engineer,Chennai,Tamil Nadu,India,https://linkedin.com/in/csv8,https://github.com/csv8,,Backend Developer,6,Anna University,B.Tech IT,"Python, SQL"
+CSV Only 9,csv9@mail.com,9876502009,ABC Corp,Software Engineer,Chennai,Tamil Nadu,India,https://linkedin.com/in/csv9,https://github.com/csv9,,Backend Developer,7,Anna University,B.Tech IT,"Python, SQL"
+CSV Only 10,csv10@mail.com,9876502010,ABC Corp,Software Engineer,Chennai,Tamil Nadu,India,https://linkedin.com/in/csv10,https://github.com/csv10,,Backend Developer,3,Anna University,B.Tech IT,"Python, SQL"
+Shared 11,shared11@mail.com,9876503011,XYZ Tech,Developer,Bengaluru,Karnataka,India,https://linkedin.com/in/shared11,https://github.com/shared11,,Full Stack Developer,5,VTU,B.E CSE,"Python, React, SQL"
+Shared 12,shared12@mail.com,9876503012,XYZ Tech,Developer,Bengaluru,Karnataka,India,https://linkedin.com/in/shared12,https://github.com/shared12,,Full Stack Developer,5,VTU,B.E CSE,"Python, React, SQL"
+Shared 13,shared13@mail.com,9876503013,XYZ Tech,Developer,Bengaluru,Karnataka,India,https://linkedin.com/in/shared13,https://github.com/shared13,,Full Stack Developer,5,VTU,B.E CSE,"Python, React, SQL"
+Shared 14,shared14@mail.com,9876503014,XYZ Tech,Developer,Bengaluru,Karnataka,India,https://linkedin.com/in/shared14,https://github.com/shared14,,Full Stack Developer,5,VTU,B.E CSE,"Python, React, SQL"
+Shared 15,shared15@mail.com,9876503015,XYZ Tech,Developer,Bengaluru,Karnataka,India,https://linkedin.com/in/shared15,https://github.com/shared15,,Full Stack Developer,5,VTU,B.E CSE,"Python, React, SQL"
+Shared 16,shared16@mail.com,9876503016,XYZ Tech,Developer,Bengaluru,Karnataka,India,https://linkedin.com/in/shared16,https://github.com/shared16,,Full Stack Developer,5,VTU,B.E CSE,"Python, React, SQL"
+Shared 17,shared17@mail.com,9876503017,XYZ Tech,Developer,Bengaluru,Karnataka,India,https://linkedin.com/in/shared17,https://github.com/shared17,,Full Stack Developer,5,VTU,B.E CSE,"Python, React, SQL"
+Shared 18,shared18@mail.com,9876503018,XYZ Tech,Developer,Bengaluru,Karnataka,India,https://linkedin.com/in/shared18,https://github.com/shared18,,Full Stack Developer,5,VTU,B.E CSE,"Python, React, SQL"
+Shared 19,shared19@mail.com,9876503019,XYZ Tech,Developer,Bengaluru,Karnataka,India,https://linkedin.com/in/shared19,https://github.com/shared19,,Full Stack Developer,5,VTU,B.E CSE,"Python, React, SQL"
+Shared 20,shared20@mail.com,9876503020,XYZ Tech,Developer,Bengaluru,Karnataka,India,https://linkedin.com/in/shared20,https://github.com/shared20,,Full Stack Developer,5,VTU,B.E CSE,"Python, React, SQL"
+Conflict 21,conflict21@mail.com,9876504021,Old Company,Engineer,Hyderabad,Telangana,India,,,,Software Engineer,4,JNTU,B.Tech,"Java, Spring"
+Conflict 22,conflict22@mail.com,9876504022,Old Company,Engineer,Hyderabad,Telangana,India,,,,Software Engineer,4,JNTU,B.Tech,"Java, Spring"
+Conflict 23,conflict23@mail.com,9876504023,Old Company,Engineer,Hyderabad,Telangana,India,,,,Software Engineer,4,JNTU,B.Tech,"Java, Spring"
+Conflict 24,conflict24@mail.com,9876504024,Old Company,Engineer,Hyderabad,Telangana,India,,,,Software Engineer,4,JNTU,B.Tech,"Java, Spring"
+Conflict 25,conflict25@mail.com,9876504025,Old Company,Engineer,Hyderabad,Telangana,India,,,,Software Engineer,4,JNTU,B.Tech,"Java, Spring"
+Conflict 26,conflict26@mail.com,9876504026,Old Company,Engineer,Hyderabad,Telangana,India,,,,Software Engineer,4,JNTU,B.Tech,"Java, Spring"
+Conflict 27,conflict27@mail.com,9876504027,Old Company,Engineer,Hyderabad,Telangana,India,,,,Software Engineer,4,JNTU,B.Tech,"Java, Spring"
+Conflict 28,conflict28@mail.com,9876504028,Old Company,Engineer,Hyderabad,Telangana,India,,,,Software Engineer,4,JNTU,B.Tech,"Java, Spring"
+Conflict 29,conflict29@mail.com,9876504029,Old Company,Engineer,Hyderabad,Telangana,India,,,,Software Engineer,4,JNTU,B.Tech,"Java, Spring"
+Conflict 30,conflict30@mail.com,9876504030,Old Company,Engineer,Hyderabad,Telangana,India,,,,Software Engineer,4,JNTU,B.Tech,"Java, Spring"
+Missing 31,missing31@mail.com,9876505031,Startup,Developer,Pune,Maharashtra,India,,,,Developer,2,,,"Go, Docker"
+Missing 32,missing32@mail.com,,Startup,Developer,Pune,Maharashtra,India,,,,Developer,2,,,"Go, Docker"
+Missing 33,missing33@mail.com,9876505033,Startup,Developer,Pune,Maharashtra,India,,,,,2,,,"Go, Docker"
+Missing 34,missing34@mail.com,,Startup,Developer,Pune,Maharashtra,India,,,,Developer,2,,,"Go, Docker"
+Missing 35,missing35@mail.com,9876505035,Startup,Developer,Pune,Maharashtra,India,,,,Developer,2,,,"Go, Docker"
+Missing 36,missing36@mail.com,,Startup,Developer,Pune,Maharashtra,India,,,,,2,,,"Go, Docker"
+Missing 37,missing37@mail.com,9876505037,Startup,Developer,Pune,Maharashtra,India,,,,Developer,2,,,"Go, Docker"
+Missing 38,missing38@mail.com,,Startup,Developer,Pune,Maharashtra,India,,,,Developer,2,,,"Go, Docker"
+Missing 39,missing39@mail.com,9876505039,Startup,Developer,Pune,Maharashtra,India,,,,,2,,,"Go, Docker"
+Missing 40,missing40@mail.com,,Startup,Developer,Pune,Maharashtra,India,,,,Developer,2,,,"Go, Docker"
+Duplicate A,dup@mail.com,9876506001,A,SE,Chennai,Tamil Nadu,India,,,,Engineer,3,Anna,B.Tech,Python
+Duplicate A Updated,dup@mail.com,9876506001,B,Senior SE,Chennai,Tamil Nadu,India,,,,Senior Engineer,5,Anna,B.Tech,"Python,React"
+Same Name,same1@mail.com,9876506003,A,SE,Mumbai,Maharashtra,India,,,,Engineer,2,MU,B.E,Java
+Same Name,same2@mail.com,9876506004,A,SE,Mumbai,Maharashtra,India,,,,Engineer,2,MU,B.E,Java
+Bad Phone,badphone@mail.com,98AB765,A,SE,Delhi,Delhi,India,,,,Engineer,2,DTU,B.Tech,Python
+Unknown Country,country@mail.com,9876506006,A,SE,Paris,Ile,Atlantis,,,,Engineer,6,Paris U,MSc,Python
+No Skills,noskills@mail.com,9876506007,A,SE,Chennai,Tamil Nadu,India,,,,Engineer,2,Anna,B.Tech,
+No Email,,9876506008,A,SE,Chennai,Tamil Nadu,India,,,,Engineer,2,Anna,B.Tech,Python
+Only CSV X,onlycsvx@mail.com,9876506009,A,SE,Chennai,Tamil Nadu,India,,,,Engineer,1,Anna,B.Tech,C++
+Only CSV Y,onlycsvy@mail.com,,A,SE,Chennai,Tamil Nadu,India,,,,,1,Anna,B.Tech,Go

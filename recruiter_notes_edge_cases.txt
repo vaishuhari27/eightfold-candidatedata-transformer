@@ -1,0 +1,200 @@
+Candidate: Notes Only 1
+Email: notes1@mail.com
+Headline: ML Enthusiast
+Skills: Python, Machine Learning
+
+Candidate: Notes Only 2
+Email: notes2@mail.com
+Headline: ML Enthusiast
+Skills: Python, Machine Learning
+
+Candidate: Notes Only 3
+Email: notes3@mail.com
+Headline: ML Enthusiast
+Skills: Python, Machine Learning
+
+Candidate: Notes Only 4
+Email: notes4@mail.com
+Headline: ML Enthusiast
+Skills: Python, Machine Learning
+
+Candidate: Notes Only 5
+Email: notes5@mail.com
+Headline: ML Enthusiast
+Skills: Python, Machine Learning
+
+Candidate: Notes Only 6
+Email: notes6@mail.com
+Headline: ML Enthusiast
+Skills: Python, Machine Learning
+
+Candidate: Notes Only 7
+Email: notes7@mail.com
+Headline: ML Enthusiast
+Skills: Python, Machine Learning
+
+Candidate: Notes Only 8
+Email: notes8@mail.com
+Headline: ML Enthusiast
+Skills: Python, Machine Learning
+
+Candidate: Notes Only 9
+Email: notes9@mail.com
+Headline: ML Enthusiast
+Skills: Python, Machine Learning
+
+Candidate: Notes Only 10
+Email: notes10@mail.com
+Headline: ML Enthusiast
+Skills: Python, Machine Learning
+
+Candidate: Shared 11
+Email: shared11@mail.com
+Headline: Full Stack Developer
+Skills: Python, React, SQL
+
+Candidate: Shared 12
+Email: shared12@mail.com
+Headline: Full Stack Developer
+Skills: Python, React, SQL
+
+Candidate: Shared 13
+Email: shared13@mail.com
+Headline: Full Stack Developer
+Skills: Python, React, SQL
+
+Candidate: Shared 14
+Email: shared14@mail.com
+Headline: Full Stack Developer
+Skills: Python, React, SQL
+
+Candidate: Shared 15
+Email: shared15@mail.com
+Headline: Full Stack Developer
+Skills: Python, React, SQL
+
+Candidate: Shared 16
+Email: shared16@mail.com
+Headline: Full Stack Developer
+Skills: Python, React, SQL
+
+Candidate: Shared 17
+Email: shared17@mail.com
+Headline: Full Stack Developer
+Skills: Python, React, SQL
+
+Candidate: Shared 18
+Email: shared18@mail.com
+Headline: Full Stack Developer
+Skills: Python, React, SQL
+
+Candidate: Shared 19
+Email: shared19@mail.com
+Headline: Full Stack Developer
+Skills: Python, React, SQL
+
+Candidate: Shared 20
+Email: shared20@mail.com
+Headline: Full Stack Developer
+Skills: Python, React, SQL
+
+Candidate: Conflict 21
+Email: conflict21@mail.com
+Headline: Senior Software Engineer
+Skills: Java, Spring, AWS
+
+Candidate: Conflict 22
+Email: conflict22@mail.com
+Headline: Senior Software Engineer
+Skills: Java, Spring, AWS
+
+Candidate: Conflict 23
+Email: conflict23@mail.com
+Headline: Senior Software Engineer
+Skills: Java, Spring, AWS
+
+Candidate: Conflict 24
+Email: conflict24@mail.com
+Headline: Senior Software Engineer
+Skills: Java, Spring, AWS
+
+Candidate: Conflict 25
+Email: conflict25@mail.com
+Headline: Senior Software Engineer
+Skills: Java, Spring, AWS
+
+Candidate: Conflict 26
+Email: conflict26@mail.com
+Headline: Senior Software Engineer
+Skills: Java, Spring, AWS
+
+Candidate: Conflict 27
+Email: conflict27@mail.com
+Headline: Senior Software Engineer
+Skills: Java, Spring, AWS
+
+Candidate: Conflict 28
+Email: conflict28@mail.com
+Headline: Senior Software Engineer
+Skills: Java, Spring, AWS
+
+Candidate: Conflict 29
+Email: conflict29@mail.com
+Headline: Senior Software Engineer
+Skills: Java, Spring, AWS
+
+Candidate: Conflict 30
+Email: conflict30@mail.com
+Headline: Senior Software Engineer
+Skills: Java, Spring, AWS
+
+Candidate: Missing 31
+Email: missing31@mail.com
+Skills: Go, Docker
+
+Candidate: Missing 32
+Email: missing32@mail.com
+Skills: Go, Docker
+
+Candidate: Missing 33
+Email: missing33@mail.com
+Skills: Go, Docker
+
+Candidate: Missing 34
+Email: missing34@mail.com
+Skills: Go, Docker
+
+Candidate: Missing 35
+Email: missing35@mail.com
+Skills: Go, Docker
+
+Candidate: Missing 36
+Email: missing36@mail.com
+Skills: Go, Docker
+
+Candidate: Missing 37
+Email: missing37@mail.com
+Skills: Go, Docker
+
+Candidate: Missing 38
+Email: missing38@mail.com
+Skills: Go, Docker
+
+Candidate: Missing 39
+Email: missing39@mail.com
+Skills: Go, Docker
+
+Candidate: Missing 40
+Email: missing40@mail.com
+Skills: Go, Docker
+
+Candidate: Duplicate A
+Email: dup@mail.com
+Headline: Principal Engineer
+Skills: Python, React, AWS
+
+Candidate: Ghost Candidate
+Email: ghost@mail.com
+Headline: Data Scientist
+Skills: Python, Pandas
+
